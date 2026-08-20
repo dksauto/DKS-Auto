@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DKS Auto | Vente & Location de véhicules</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #111;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 38px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 8px;
+      color: #ddd;
+      font-size: 16px;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+                  url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h2 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      margin: 6px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .whatsapp {
+      background: #25D366;
+      color: white;
+    }
+
+    .call {
+      background: white;
+      color: #111;
+    }
+
+    .section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 35px;
+    }
+
+    .cars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .car {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px rgba(0,0,0,.12);
+    }
+
+    .car img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .car-content {
+      padding: 20px;
+    }
+
+    .car h3 {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .contact {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    .contact h2 {
+      margin-bottom: 15px;
+      font-size: 30px;
+    }
+
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      .hero h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>DKS AUTO</h1>
+  <p>Vente & Location de véhicules à Douala</p>
+</header>
+
+<section class="hero">
+  <h2>Trouvez votre prochaine voiture</h2>
+  <p>Des véhicules sélectionnés pour vous.</p>
+
+  <a class="btn whatsapp"
+     href="https://wa.me/237698217043">
+     💬 WhatsApp
+  </a>
+
+  <a class="btn call"
+     href="tel:+237698217043">
+     📞 Appeler
+  </a>
+</section>
+
+<section class="section">
+
+  <h2>Nos véhicules</h2>
+
+  <div class="cars">
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Toyota Avensis</h3>
+        <p>Disponible à la vente.</p>
+        <div class="price">Prix : Sur demande</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Toyota Land Cruiser</h3>
+        <p>Disponible à la vente et à la location.</p>
+        <div class="price">Prix : Sur demande</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Toyota Fortuner</h3>
+        <p>Disponible à la vente et à la location.</p>
+        <div class="price">Prix : Sur demande</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Toyota 4Runner</h3>
+        <p>Disponible à la vente.</p>
+        <div class="price">Prix : Sur demande</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Toyota Corolla Verso</h3>
+        <p>Disponible à la vente.</p>
+        <div class="price">Prix : Sur demande</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=900&q=80">
+      <div class="car-content">
+        <h3>Hyundai Elantra 2021</h3>
+        <p>Modèle 2021 — disponible à la vente.</p>
+        <div class="price">17 000 000 FCFA</div>
+        <a class="btn whatsapp" href="https://wa.me/237698217043">WhatsApp</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Besoin d'un véhicule ?</h2>
+  <p>Contactez DKS Auto directement sur WhatsApp.</p>
+
+  <br>
+
+  <a class="btn whatsapp"
+     href="https://wa.me/237698217043">
+     💬 698 217 043
+  </a>
+</section>
+
+<footer>
+  © 2026 DKS Auto — Vente & Location de véhicules à Douala
+</footer>
+
+</body>
+</html>
